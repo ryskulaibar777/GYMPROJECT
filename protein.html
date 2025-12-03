@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гантели | GYM HUB</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">GYM HUB</div>
+  <div class="tagline">Начни сегодня — побеждай завтра</div>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="trainings.html">Тренировки</a>
+    <a href="blog.html">Блог</a>
+    <a href="community.html">Сообщество</a>
+    <a href="shop.html" class="active">Магазин</a>
+    <a href="account.html">Личный кабинет</a>
+    <a href="header">Автор</a>
+  </nav>
+</header>
+
+<main class="container product-page">
+
+<div class="product-container">
+
+  <!-- ЛЕВАЯ ЧАСТЬ: ФОТО -->
+  <div class="product-image">
+      <img id="mainImage" src="images/protein.png" alt="Гантели">
+      <div class="image-gallery">
+        <img onclick="changeImage(this)" src="images/protein.png">
+        <img onclick="changeImage(this)" src="images/protein1.png">
+        <img onclick="changeImage(this)" src="images/protein2.png">
+        <img onclick="changeImage(this)" src="images/protein3.png">
+        <img onclick="changeImage(this)" src="images/protein4.png">
+        <img onclick="changeImage(this)" src="images/protein5.png">
+      </div>
+  </div>
+
+  <!-- ПРАВАЯ ЧАСТЬ: ИНФОРМАЦИЯ -->
+  <div class="product-info">
+      <h1>Протеин 1 кг</h1>
+      <p class="description">Поддержка роста мышц и восстановления.</p>
+
+      <label>Выбери вес:</label>
+      <select>
+        <option>Ваниль</option>
+        <option>Шоколад</option>
+        <option>Печенье</option>
+        <option>Клубника</option>
+        <option>Тирамису</option>
+      </select>
+
+      <label>Способ оплаты:</label>
+      <select>
+        <option>Kaspi QR</option>
+        <option>Kaspi Перевод</option>
+        <option>Банковская карта</option>
+        <option>Наличные при получении</option>
+      </select>
+
+      <label>Доставка:</label>
+      <select>
+        <option>Курьер по городу (1–2 дня)</option>
+        <option>Казпочта (3–7 дней)</option>
+        <option>Самовывоз из магазина</option>
+      </select>
+
+      <h3>Характеристики:</h3>
+      <ul>
+        <li>Форма выпуска: Порошок</li>
+        <li>Пищевая ценность (на 100 г порошка):</li>
+        <ol> Белки: 70–90 г </ol>
+        <ol> Жиры: 1–5 г </ol>  
+        <ol> Углеводы: 1–8 г </ol>
+        <ol> Калорийность: 350–400 ккал </ol>
+      </ul>
+
+      <a href="protein.html">
+        <button class="buy-btn">Купить сейчас</button>
+      </a>
+  </div>
+
+</div>
+
+<script>
+  function changeImage(image) {
+    document.getElementById("mainImage").src = image.src;
+  }
+</script>
+</main>
+
+<footer>
+  <p>© 2025 GYM HUB. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
